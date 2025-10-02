@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deckoviz - Before & After Visualization</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Deckoviz - Before & After Visualization</h1>
+        
+        <div class="upload-section">
+            <h2>Upload Room Image</h2>
+            <input type="file" id="imageUpload" accept="image/*">
+            <button id="processBtn" disabled>Process Image</button>
+        </div>
+        
+        <div class="visualization-section">
+            <div class="image-container">
+                <div class="image-pair">
+                    <div class="image-box">
+                        <h3>Before Deckoviz</h3>
+                        <img id="beforeImage" src="" alt="Original room image">
+                    </div>
+                    <div class="image-box">
+                        <h3>After Deckoviz</h3>
+                        <img id="afterImage" src="" alt="Room with Deckoviz installed">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="metadata-section">
+            <h3>Placement Metadata</h3>
+            <pre id="metadataOutput"></pre>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
